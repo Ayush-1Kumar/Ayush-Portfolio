@@ -1,0 +1,144 @@
+@import "../../vars.css";
+
+/* MAIN WRAPPER */
+.container {
+  position: relative;
+  width: 85%;
+  margin: 130px auto;
+  padding: 70px 60px;
+  border-radius: 24px;
+
+  /* Soft glass background with premium tint */
+  background: rgba(30, 30, 45, 0.55);
+  backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255, 255, 255, 0.10);
+
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55);
+  transition: all 0.35s ease;
+}
+
+.container:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 25px 55px rgba(0, 0, 0, 0.7);
+}
+
+/* TITLE */
+.title {
+  text-align: center;
+  font-size: 44px;
+  font-weight: 800;
+  margin-bottom: 45px;
+  letter-spacing: 2px;
+
+  /* Premium gradient text */
+  background: linear-gradient(90deg, #d4b9ff, #a8e3ff, #c9f7ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* LAYOUT */
+.content {
+  display: flex;
+  align-items: center;
+  gap: 70px;
+}
+
+/* IMAGE */
+.aboutImage {
+  width: 38%;
+  border-radius: 20px;
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+  transition: 0.3s ease-out;
+}
+
+.aboutImage:hover {
+  transform: scale(1.04);
+}
+
+/* ABOUT ITEMS */
+.aboutItems {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+/* CARD STYLE */
+.aboutItem {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 25px;
+
+  border-radius: 18px;
+
+  /* NEW Professional Gradient */
+  background: linear-gradient(
+    120deg,
+    rgba(160, 130, 255, 0.18),
+    rgba(110, 180, 255, 0.10),
+    rgba(255, 255, 255, 0.05)
+  );
+
+  border-left: 4px solid #bda9ff;
+
+  backdrop-filter: blur(12px);
+
+  transition: 0.35s ease;
+  cursor: pointer;
+}
+
+.aboutItem:hover {
+  transform: translateX(12px);
+  border-left-color: #d8c7ff;
+  background: linear-gradient(
+    120deg,
+    rgba(160, 130, 255, 0.28),
+    rgba(110, 180, 255, 0.18),
+    rgba(255, 255, 255, 0.10)
+  );
+}
+
+/* TITLES INSIDE ITEMS */
+.aboutItem h3 {
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 6px;
+
+  /* Softer, elegant color */
+  color: #e6daff;
+}
+
+/* PARA */
+.aboutItem p {
+  font-size: 18px;
+  color: #e7eaff;
+  opacity: 0.9;
+}
+
+/* MOBILE */
+@media screen and (max-width: 900px) {
+  .container {
+    width: 92%;
+    padding: 40px 25px;
+  }
+
+  .content {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+
+  .aboutImage {
+    width: 75%;
+  }
+
+  .aboutItems {
+    gap: 22px;
+  }
+
+  .aboutItem {
+    flex-direction: column;
+  }
+}

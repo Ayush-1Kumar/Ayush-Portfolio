@@ -1,0 +1,26 @@
+[
+  {
+    "title": "CrowdCraft",
+    "imageSrc": "projects/project.png",
+    "description": "A full-stack social media platform with real-time chat, posts, friend requests, and video calling.",
+    "skills": ["React", "Node", "Express", "MongoDB", "Socket.io", "WebRTC"],
+    "demo": "https://www.example.com",
+    "source": "https://github.com/Ayush-1Kumar/socialmedia"
+  },
+  {
+    "title": "Medico",
+    "imageSrc": "projects/project.png",
+    "description": "A doctor appointment platform with role-based dashboards, secure authentication, and Razorpay payments.",
+    "skills": ["React", "Node", "Express", "MongoDB", "Razorpay", "Multer"],
+    "demo": "https://www.example.com",
+    "source": "https://github.com/Ayush-1Kumar/Medico"
+  },
+  {
+    "title": "Typing Master",
+    "imageSrc": "projects/project.png",
+    "description": "A typing test platform with WPM tracking, accuracy stats, and a global leaderboard.",
+    "skills": ["React", "Node", "Express", "MongoDB"],
+    "demo": "https://www.example.com",
+    "source": "https://github.com/Ayush-1Kumar/typing"
+  }
+]

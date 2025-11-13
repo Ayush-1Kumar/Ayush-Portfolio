@@ -1,0 +1,118 @@
+@import "../../vars.css";
+
+/* MAIN PROJECT CARD */
+.container {
+  display: flex;
+  flex-direction: column;
+  padding: 24px 26px;
+
+  border-radius: 22px;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  box-shadow: 0 14px 25px rgba(0, 0, 0, 0.35);
+
+  transition: 0.35s ease;
+  cursor: pointer;
+  max-width: 360px;
+}
+
+/* HOVER EFFECT */
+.container:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 35px rgba(0, 0, 0, 0.45);
+  border-color: #8ed6ff;
+}
+
+/* IMAGE */
+.image {
+  width: 100%;
+  border-radius: 16px;
+  margin-bottom: 20px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
+
+  transition: 0.3s ease;
+}
+
+.container:hover .image {
+  transform: scale(1.04);
+}
+
+/* TITLE */
+.title {
+  font-size: 26px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: var(--color-text);
+}
+
+/* DESCRIPTION */
+.description {
+  margin-top: 10px;
+  font-size: 18px;
+  opacity: 0.88;
+  line-height: 1.45;
+  color: var(--color-text);
+}
+
+/* SKILL TAGS */
+.skills {
+  margin-top: 18px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+}
+
+.skill {
+  font-size: 15px;
+  padding: 6px 16px;
+  border-radius: 50px;
+
+  background: rgba(140, 210, 255, 0.15);
+  color: #c8eaff;
+
+  border: 1px solid rgba(140, 210, 255, 0.35);
+  backdrop-filter: blur(6px);
+
+  transition: 0.25s ease;
+}
+
+.skill:hover {
+  background: rgba(140, 210, 255, 0.28);
+  border-color: #9cdfff;
+}
+
+/* BUTTONS SECTION */
+.links {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 24px;
+}
+
+/* BUTTONS */
+.link {
+  flex: 1;
+  text-align: center;
+  margin: 0 6px;
+
+  padding: 10px 0;
+  border-radius: 12px;
+
+  background: linear-gradient(135deg, #4fc3f7, #0288d1);
+  color: white;
+
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: 700;
+
+  box-shadow: 0 6px 14px rgba(0, 150, 255, 0.35);
+  transition: 0.3s ease;
+}
+
+.link:hover {
+  transform: translateY(-4px);
+  background: linear-gradient(135deg, #64d9ff, #00a8ff);
+  box-shadow: 0 8px 20px rgba(0, 150, 255, 0.55);
+}

@@ -1,0 +1,135 @@
+@import "../../vars.css";
+
+/* NAV MAIN WRAPPER */
+.navbar {
+  width: 100%;
+  padding: 22px 10%;
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  background: rgba(20, 20, 20, 0.55);
+  backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+
+  z-index: 999;
+
+  animation: fadeDown 0.6s ease;
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* LOGO / NAME */
+.logo {
+  font-size: 32px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--color-text);
+
+  background: linear-gradient(90deg, #8ed6ff, #ffffff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+
+  transition: 0.3s ease;
+}
+
+.logo:hover {
+  opacity: 0.8;
+  transform: translateY(-2px);
+}
+
+/* DESKTOP MENU */
+.menuItems {
+  display: flex;
+  list-style: none;
+  gap: 45px;
+}
+
+.menuItems li a {
+  text-decoration: none;
+  color: var(--color-text);
+  font-size: 20px;
+  font-weight: 500;
+  position: relative;
+  transition: 0.3s ease;
+}
+
+/* Hover underline animation */
+.menuItems li a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  left: 0;
+  bottom: -4px;
+  background: #79d7ff;
+  transition: 0.3s ease;
+}
+
+.menuItems li a:hover::after {
+  width: 100%;
+}
+
+.menuItems li a:hover {
+  color: #79d7ff;
+}
+
+/* MENU BUTTON (MOBILE ICON) */
+.menuBtn {
+  display: none;
+  width: 34px;
+  cursor: pointer;
+  filter: brightness(90%);
+}
+
+/* MOBILE MENU */
+@media screen and (max-width: 900px) {
+  .menuBtn {
+    display: block;
+  }
+
+  .menuItems {
+    position: absolute;
+    top: 80px;
+    right: 10%;
+    width: 220px;
+
+    flex-direction: column;
+    align-items: center;
+
+    background: rgba(25, 25, 25, 0.85);
+    backdrop-filter: blur(12px);
+
+    padding: 25px 0;
+    border-radius: 14px;
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+
+    transform: translateY(-160%);
+    opacity: 0;
+    transition: 0.35s ease;
+  }
+
+  .menuOpen {
+    transform: translateY(0%);
+    opacity: 1;
+  }
+
+  .menuItems li a {
+    font-size: 22px;
+  }
+}
